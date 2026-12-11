@@ -25,7 +25,6 @@ UserSettings/
 *.mdb
 *.opendb
 *.VC.db
-*.apk
 *.aab
 *.ipa
 *.unitypackage
